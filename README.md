@@ -146,15 +146,15 @@ WakaTime
 <!--START_SECTION:waka-->
 
 ```txt
-From: 16 September 2022 - To: 14 December 2026
+From: 16 September 2022 - To: 16 December 2026
 
-Total Time: 6,232 hrs 52 mins
+Total Time: 6,251 hrs 46 mins
 
-Dart                   3,349 hrs 44 mins     █████████████▓▒▒▒▒▒▒▒▒▒▒▒   53.74 %
-JavaScript             636 hrs 58 mins       ██▓▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒   10.22 %
-Kotlin                 432 hrs 1 min         █▓▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒   06.93 %
-XML                    362 hrs 15 mins       █▓▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒   05.81 %
-TypeScript             238 hrs 47 mins       █▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒   03.83 %
+Dart                   3,357 hrs 31 mins     █████████████▓▒▒▒▒▒▒▒▒▒▒▒   53.71 %
+JavaScript             637 hrs 1 min         ██▓▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒   10.19 %
+Kotlin                 432 hrs 1 min         █▓▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒   06.91 %
+XML                    362 hrs 15 mins       █▓▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒   05.79 %
+TypeScript             238 hrs 47 mins       █▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒   03.82 %
 ```
 
 <!--END_SECTION:waka-->
